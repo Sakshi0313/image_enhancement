@@ -1,0 +1,51 @@
+# Kiro IDE
+.kiro/
+
+# Node
+node_modules/
+build/
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+*.egg
+
+# Virtual environment
+underwater-ai-backend/venv/
+
+# Large model files (too big for GitHub)
+underwater-ai-backend/checkpoints/*.pth
+underwater-ai-backend/funie-gan/
+
+# Large datasets
+underwater-ai-backend/datasets/
+
+# Uploaded/processed images
+underwater-ai-backend/uploads/
+underwater-ai-backend/results/
+
+# Logs
+underwater-ai-backend/logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Notebooks output
+*.ipynb_checkpoints/
+
+# Temp files
+*.tmp
+*.zip
